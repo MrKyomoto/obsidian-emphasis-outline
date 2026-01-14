@@ -6,3 +6,78 @@ available in the app when your plugin is enabled.
 If your plugin does not need CSS, delete this file.
 
 */
+
+/* 面板标题样式 */
+.emphasis-panel-title {
+  font-size: 16px;
+  margin: 0 0 12px 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  color: var(--text-normal);
+}
+
+/* 面板内容容器 */
+.emphasis-panel-content {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 无内容提示 */
+.emphasis-empty-tip {
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 10px 0;
+  margin: 0;
+}
+
+/* 分组折叠容器 */
+.emphasis-group-wrap {
+  width: 100%;
+  margin: 8px 0;
+  padding: 4px 6px;
+  border-radius: 6px;
+  background-color: var(--background-secondary);
+  transition: all 0.2s ease;
+}
+
+/* 分组标题样式 */
+.emphasis-group-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-accent);
+  cursor: pointer;
+  user-select: none;
+}
+
+/* 分组内容列表 */
+.emphasis-group-list {
+  list-style: none;
+  padding: 6px 0 6px 18px;
+  margin: 0;
+}
+
+/* 单个强调项样式 */
+.emphasis-item {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-normal);
+  padding: 2px 0;
+  margin: 2px 0;
+  cursor: pointer;
+  border-radius: 4px;
+  padding-left: 6px;
+  transition: all 0.1s ease;
+}
+
+/* 鼠标悬浮高亮 */
+.emphasis-item:hover {
+  background-color: var(--background-modifier-hover);
+  color: var(--text-accent-hover);
+  transform: translateX(2px);
+}
+
+/* 选中态优化 */
+.emphasis-item:active {
+  background-color: var(--background-modifier-active);
+}
